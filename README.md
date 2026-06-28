@@ -145,9 +145,9 @@ Firmware completo do ESP32 (mestre + escravo ESP-NOW):
  
 ## 👤 Autor
  
-**André Martins**  
-Trabalho de Conclusão de Curso — Engenharia / Tecnologia  
-2025
+**André Athaydes Martins**  
+Trabalho de Conclusão de Curso — Técnico em Eletrotécnica  
+2026
  
 ---
  
